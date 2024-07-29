@@ -4,7 +4,7 @@
 
 3.Que tipos de elementos funcionan con la energía no renovable del gas natural
 
-Solución 
+Solución:
 
 1.
 El carbón es una fuente de energía no renovable que se utiliza para generar electricidad y calor. A continuación, te presento algunos tipos de elementos que funcionan con la energía del carbón:
