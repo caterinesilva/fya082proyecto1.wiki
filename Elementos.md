@@ -1,3 +1,5 @@
+Preguntas:
+
 1.Que tipos de elementos funcionan con la energía no renovable del carbón 
 
 2.Que tipos de elementos funcionan con la energía norenovable del petróleo
