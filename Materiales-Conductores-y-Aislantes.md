@@ -1,3 +1,47 @@
+02/ 09/ 2024
+
+*Materiales Conductores*.
+
+Un material conductor es aquel que ofrece poca resistencia al movimiento de una cargar eléctrica. Sus átomos se caracterizan por tener pocos electrones en su capa de valencia por lo que no necesita mucha energía para que éstos salten de un lado a otro.
+
+Los materiales conductores incluyen metales eléctricos, super conductores, semi conductores, plasma y algunos conductores no metálicos como grafito y polímero conductores. 
+
+El cobre tiene una alta conductividad eléctrica y es el estándar internacional con el que se comparan todos los conductores eléctricos.
+Algunos materiales conductores son:
+
+● Cobre.
+● Agua.
+● Plata.
+● Metal.
+● Oro.
+● Acero.
+● Bronce.
+● Mercurio.
+● Níquel.
+● Platino.
+● Latón.
+● Aluminio.
+● Plomo.
+
+*Materiales Aislantes*.
+
+Son aquellos que tienen gran resistencia al paso de la corriente eléctrica. Su finalidad es funcionar como mediadores entre los conductores eléctricos para evitar cortos circuitos, y en ciertas ocasiones resguardar a una persona de sufrir una descarga.
+
+Algunos materiales que se consideran aislantes:
+
+● Silicona.
+● Vidrio.
+● Papel.
+● Teflón.
+● Madera.
+● Plástico.
+● Aceite.
+● Cerámica.
+● Caucho.
+● Polímeros.
+● Corcho.
+● Goma.
+
 Consultar: cuál es la definición, función y características de los materiales conductores y aislantes 
 
 CONDUCTORES 
