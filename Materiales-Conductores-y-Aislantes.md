@@ -7,15 +7,30 @@ CONDUCTORES
 .Plata
 .Metal
 .acero 
+.Oro
+.Bronce 
+.Mercurio 
+.Níquel 
+.Platino 
+.Latón
+.Aluminio 
+.Plomo 
 
 AISLANTES 
 
-.Cilicona
+.Silicona
 .Vidrio 
 .Papel
-.Teflon 
+.Telón 
 .Madera 
- 
+.Plástico 
+.Aceite 
+.Cerámica 
+.Caucho
+.Polímeros 
+.Corcho 
+.Goma
+
 CONSULTA 
 
 
